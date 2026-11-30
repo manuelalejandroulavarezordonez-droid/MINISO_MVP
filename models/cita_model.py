@@ -47,6 +47,7 @@ class CitaModel:
             try:
                 cursor.execute("SELECT * FROM citas_medicas")
                 return cursor.fetchall()
+
             finally:
                 cursor.close()
 
